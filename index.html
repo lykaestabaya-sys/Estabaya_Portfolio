@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lyka D. Estabaya - Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      background: linear-gradient(135deg, #ffb6f0 0%, #c59cff 100%);
+      min-height: 100vh;
+      animation: fadeIn 1.2s ease-in forwards;
+      opacity: 0;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .top-nav {
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 4px 15px rgba(204, 153, 255, 0.3);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      transition: background 0.3s ease;
+    }
+
+    .nav-container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .nav-menu {
+      display: flex;
+      list-style: none;
+      justify-content: center;
+    }
+
+    .nav-menu a {
+      display: block;
+      padding: 15px 25px;
+      text-decoration: none;
+      color: #5a2678;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      border-bottom: 3px solid transparent;
+      border-radius: 8px;
+    }
+
+    .nav-menu a:hover {
+      background: rgba(255, 182, 240, 0.4);
+      border-bottom-color: #d68bff;
+      box-shadow: 0 0 10px rgba(198, 125, 255, 0.5);
+    }
+
+    .nav-menu a.active {
+      color: #8c2ad6;
+      border-bottom-color: #b364ff;
+    }
+
+    .main-content {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      text-align: center;
+      animation: fadeIn 1.5s ease-in;
+    }
+
+    h1 {
+      font-size: 3em;
+      color: #4b006e;
+      margin-bottom: 20px;
+      text-shadow: 0 2px 8px rgba(181, 102, 255, 0.3);
+    }
+
+    .welcome-text {
+      font-size: 1.2em;
+      color: #5e2b7f;
+      margin-bottom: 30px;
+    }
+
+    img {
+      width: 400px;
+      height: auto;
+      border-radius: 50%;
+      margin-top: 20px;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+      box-shadow: 0 0 20px rgba(198, 125, 255, 0.4);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px rgba(198, 125, 255, 0.6);
+    }
+
+    @media (max-width: 768px) {
+      .nav-menu {
+        flex-wrap: wrap;
+      }
+
+      .nav-menu a {
+        padding: 12px 15px;
+        font-size: 14px;
+      }
+
+      h1 {
+        font-size: 2em;
+      }
+
+      img {
+        width: 250px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="top-nav">
+    <div class="nav-container">
+      <ul class="nav-menu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="main-content">
+    <h1>Welcome to My Portfolio</h1>
+    <p class="welcome-text">I'm Lyka D. Estabaya, an Information System student passionate about technology and innovation.</p>
+    <img src="c:\Users\estab\Downloads\ddeba338-be30-4f84-bf9b-d908d7d40420-removebg.png" alt="Lyka D. Estabaya">
+  </div>
+</body>
+</html>
